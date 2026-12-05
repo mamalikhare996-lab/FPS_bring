@@ -39,7 +39,7 @@ task.spawn(function()
     
     -- Execute the external Patchma Hub script after the final delay
     local success, err = pcall(function()
-       loadstring(game:HttpGet("https://raw.githubusercontent.com/mamalikhare996-lab/FPS_bring/refs/heads/main/FPS_BRING"))()
+       loadstring(game:HttpGet("https://raw.githubusercontent.com/mamalikhare996-lab/FPS_bring/refs/heads/main/AMIR_FPS666"))()
     end)
     
     if not success then
